@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f3f0e9">
+<title>Уехать нельзя остаться — мультимедийный лонгрид</title>
+<meta name="claude:search" content="Мультимедийный лонгрид о молодёжной миграции: почему молодые люди уезжают учиться и работать. Есть истории, видео, схема направлений и вопрос читателю.">
+<style>
+:root{
+ --paper:#f3f0e9;--ink:#20221f;--muted:#74766e;--line:#d8d5cc;
+ --accent:#a7442d;--accent2:#d5a28d;--dark:#202722;--cream:#e8e3d8;
+ --serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.55}
+a{color:inherit}
+.progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:0;z-index:20}
+header{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;border-bottom:1px solid var(--line);background:rgba(243,240,233,.94);position:sticky;top:0;z-index:15;backdrop-filter:blur(12px)}
+.brand{font-family:var(--serif);font-size:20px;letter-spacing:-.5px}
+.brand b{color:var(--accent);font-weight:normal}
+nav{display:flex;gap:22px;font-size:11px;letter-spacing:.11em;text-transform:uppercase}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+.menu-btn{display:none;border:0;background:none;font-size:22px}
+.hero{min-height:calc(100vh - 68px);display:grid;grid-template-columns:1.02fr .98fr;position:relative;overflow:hidden}
+.hero-copy{padding:10vh 6vw 8vh 10vw;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.kicker,.eyebrow{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+.hero h1{font:clamp(64px,9vw,142px)/.86 var(--serif);letter-spacing:-.075em;margin:28px 0 24px;max-width:740px}
+.hero h1 span{display:block;color:var(--accent);font-style:italic;font-weight:normal}
+.hero-deck{font:clamp(19px,2vw,25px)/1.4 var(--serif);max-width:480px}
+.byline{margin-top:42px;font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.hero-art{position:relative;min-height:580px;background:#d7d1c5;overflow:hidden}
+.hero-art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:saturate(.62)}
+.hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(32,34,31,.08),transparent 40%),linear-gradient(0deg,rgba(20,25,22,.35),transparent 40%)}
+.photo-credit{position:absolute;bottom:18px;right:24px;color:white;font-size:10px;letter-spacing:.1em;text-transform:uppercase;z-index:2}
+.scroll-note{position:absolute;bottom:28px;left:10vw;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.intro{padding:100px 20px 110px;text-align:center;max-width:900px;margin:auto}
+.intro p{font:clamp(25px,3.2vw,42px)/1.35 var(--serif);margin:24px auto}
+.intro .small{font:12px var(--sans);color:var(--muted);max-width:580px;line-height:1.7}
+.chapter{padding:90px 7vw;border-top:1px solid var(--line)}
+.chapter-head{display:grid;grid-template-columns:100px minmax(0,760px);gap:30px;max-width:1100px;margin:0 auto 55px}
+.chapter-no{font:italic 42px var(--serif);color:var(--accent)}
+.chapter h2{font:clamp(42px,6vw,76px)/.98 var(--serif);letter-spacing:-.055em;margin:8px 0 18px;font-weight:normal}
+.chapter-lead{font:21px/1.45 var(--serif);max-width:700px;color:#4d5049}
+.content{max-width:1100px;margin:auto}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:start}
+.prose{max-width:650px;font:18px/1.8 var(--serif)}
+.prose p{margin:0 0 22px}
+.dropcap:first-letter{float:left;font:76px/.78 var(--serif);color:var(--accent);padding:9px 10px 0 0}
+.note{font:11px/1.6 var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:12px;margin-top:24px}
+.image-block{margin:0;position:relative}
+.image-block img{width:100%;display:block;max-height:610px;object-fit:cover;filter:saturate(.68)}
+.image-block figcaption{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding-top:10px}
+.pullquote{margin:55px auto;padding:40px 0;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);max-width:850px;text-align:center}
+.pullquote blockquote{font:clamp(30px,4vw,48px)/1.2 var(--serif);margin:0}
+.pullquote cite{display:block;font:10px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:20px;font-style:normal}
+.data-panel{background:var(--dark);color:#f3f0e9;padding:70px 7vw}
+.data-inner{max-width:1100px;margin:auto}
+.data-panel h2{font:clamp(42px,6vw,72px)/1 var(--serif);font-weight:normal;letter-spacing:-.05em;max-width:700px;margin:10px 0 18px}
+.data-panel .sub{color:#c3c6bd;max-width:650px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#555b53;margin:45px 0 22px}
+.stat{background:var(--dark);padding:28px 24px;min-height:170px}
+.stat strong{display:block;font:clamp(38px,5vw,62px)/1 var(--serif);color:#e2a38e;font-weight:normal}
+.stat span{display:block;font-size:12px;color:#d0d1c9;margin-top:15px;max-width:220px}
+.warning{font-size:11px;color:#c3c6bd;max-width:800px;line-height:1.6}
+.map-wrap{background:#e5e0d5;padding:30px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.map-graphic{width:100%;height:auto}
+.map-copy h3{font:32px var(--serif);font-weight:normal;margin:0 0 14px}
+.map-copy p{font-size:14px;color:#55584f}
+.map-tabs{display:flex;gap:8px;margin:20px 0}
+.map-tabs button,.choice button{border:1px solid #aaa99f;background:transparent;padding:9px 13px;font:11px var(--sans);letter-spacing:.06em;cursor:pointer}
+.map-tabs button.active,.choice button.active{background:var(--accent);border-color:var(--accent);color:white}
+.map-caption{font-size:10px;color:var(--muted);margin-top:12px}
+.interview{display:grid;grid-template-columns:1fr 1fr;background:#e6e1d7}
+.video-placeholder{min-height:390px;background:#303832;display:flex;align-items:center;justify-content:center;color:white;position:relative;overflow:hidden}
+.video-placeholder video{position:absolute;width:100%;height:100%;object-fit:cover;background:#000}
+.play{position:relative;border:1px solid rgba(255,255,255,.8);border-radius:50%;width:72px;height:72px;display:grid;place-items:center;font-size:23px;background:rgba(0,0,0,.18)}
+.video-placeholder small{position:absolute;bottom:20px;left:22px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;z-index:2;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.interview-copy{padding:55px 6vw;align-self:center}
+.interview-copy h3{font:38px/1.08 var(--serif);font-weight:normal;margin:12px 0}
+.interview-copy p{font:16px/1.7 var(--serif);color:#55584f}
+.prompt{font-size:11px;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin-top:25px}
+.timeline{max-width:900px;margin:20px auto 0;border-left:1px solid #b9b5aa;padding-left:34px}
+.time-item{position:relative;padding:0 0 38px}
+.time-item:before{content:"";position:absolute;left:-40px;top:5px;width:11px;height:11px;background:var(--accent);border-radius:50%}
+.time-item b{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent)}
+.time-item h3{font:28px var(--serif);font-weight:normal;margin:7px 0}
+.time-item p{font:15px/1.7 var(--serif);max-width:650px;color:#55584f;margin:0}
+.choice{background:#e7e2d8;padding:50px 6vw;text-align:center}
+.choice h2{font:clamp(38px,5vw,60px)/1 var(--serif);font-weight:normal;max-width:700px;margin:10px auto 20px}
+.choice p{font:16px/1.7 var(--serif);max-width:620px;margin:0 auto 22px}
+.choice-options{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.choice-result{margin:22px auto 0;max-width:560px;font:italic 21px/1.45 var(--serif);color:var(--accent);min-height:62px}
+.sources{padding:75px 7vw 90px;background:#202722;color:#f3f0e9}
+.sources-inner{max-width:1000px;margin:auto}
+.sources h2{font:46px var(--serif);font-weight:normal;margin:10px 0 30px}
+.sources ol{padding-left:20px;color:#d0d1c9;font-size:13px;line-height:1.9}
+.sources a{color:#e2a38e}
+.sources .disclaimer{font-size:11px;color:#aeb3a9;margin-top:30px;border-top:1px solid #555b53;padding-top:18px}
+footer{padding:22px 7vw;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media(max-width:760px){
+ header{height:60px;padding:0 5vw}nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--paper);padding:20px 5vw;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu-btn{display:block}
+ .hero{grid-template-columns:1fr;min-height:0}.hero-copy{padding:75px 8vw 50px}.hero h1{font-size:clamp(62px,17vw,100px)}.hero-art{min-height:55vh}.scroll-note{display:none}
+ .intro{padding:70px 8vw}.chapter{padding:65px 7vw}.chapter-head{grid-template-columns:48px 1fr;gap:12px;margin-bottom:35px}.chapter-no{font-size:30px}.chapter h2{font-size:46px}.chapter-lead{font-size:18px}
+ .two-col,.map-wrap,.interview{grid-template-columns:1fr}.prose{font-size:17px}.stat-grid{grid-template-columns:1fr}.stat{min-height:120px}.data-panel{padding:60px 7vw}.map-wrap{padding:22px}.interview-copy{padding:38px 8vw}.video-placeholder{min-height:280px}
+ footer{gap:15px;flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+header{top:env(safe-area-inset-top,0px)}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header>
+ <div class="brand">Уехать <b>нельзя</b> остаться</div>
+ <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+ <nav id="nav">
+  <a href="#why">Причины</a><a href="#numbers">Цифры</a><a href="#stories">Истории</a><a href="#brain">Утечка мозгов</a><a href="#sources">Источники</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero">
+ <div class="hero-copy">
+  <div class="kicker">Мультимедийное журналистское исследование</div>
+  <h1>Уехать <span>нельзя</span> остаться</h1>
+  <div class="hero-deck">Почему молодёжь ищет будущее за пределами родной страны — и что заставляет её выбирать между возможностями и домом.</div>
+  <div class="byline">Спецпроект · Образование / миграция / поколение Z</div>
+ </div>
+ <div class="hero-art">
+  <img src="two.jpg" alt="Групповое фото участников семинара">
+  <div class="photo-credit">Иллюстративное фото</div>
+ </div>
+ <div class="scroll-note">↓ Прокрутите, чтобы начать историю</div>
+</section>
+
+<section class="intro reveal">
+ <div class="eyebrow">Вопрос, с которого всё начинается</div>
+ <p>Иногда переезд начинается не с билета. Он начинается с мысли: <i>а что, если моя жизнь может сложиться где-то ещё?</i></p>
+ <div class="small">Для одних отъезд — шанс получить образование и построить карьеру. Для других — вынужденный ответ на нехватку возможностей. Но почти всегда это решение сложнее, чем кажется со стороны.</div>
+</section>
+
+<section class="chapter" id="why">
+ <div class="chapter-head reveal">
+  <div class="chapter-no">01</div>
+  <div><div class="eyebrow">Точка отправления</div><h2>Не просто уехать</h2><div class="chapter-lead">За решением сменить страну редко стоит одна причина. Чаще это сумма ожиданий, обстоятельств и надежд.</div></div>
+ </div>
+ <div class="content two-col">
+  <div class="prose reveal">
+   <p class="dropcap">Представим выпускницу, которая выбирает университет. Дома у неё семья, друзья, знакомые улицы и понятная жизнь. В другой стране — незнакомый город, общежитие, новый язык и возможность начать с чистого листа.</p>
+   <p>Она сравнивает не только стоимость обучения. Важны перспективы стажировки, востребованность профессии, возможность остаться после выпуска, уровень самостоятельности и ощущение, что её усилия приведут к результату.</p>
+   <p>Так личный выбор становится частью большого процесса — образовательной и трудовой мобильности. Люди перемещаются не только между странами: они перемещаются между возможностями.</p>
+  </div>
+  <figure class="image-block reveal">
+   <img src="first.jpg" alt="Паспорта разных стран в руках участников">
+   <figcaption>Университет становится для многих первой точкой самостоятельного выбора. Иллюстративное фото.</figcaption>
+  </figure>
+ </div>
+ <div class="pullquote reveal"><blockquote>«Я уезжаю не потому, что мне нечего делать дома. Я уезжаю потому, что хочу попробовать больше».</blockquote></div>
+</section>
+
+<section class="data-panel" id="numbers">
+ <div class="data-inner">
+  <div class="eyebrow" style="color:#e2a38e">02 / Масштаб явления</div>
+  <h2>За личными решениями стоят большие перемещения</h2>
+  <p class="sub">Миграция молодёжи — не единый поток и не одна статистическая категория. Образовательная мобильность, трудовая миграция и постоянное переселение измеряются по-разному.</p>
+  <div class="stat-grid">
+   <div class="stat"><strong>≈ 65 тыс.</strong><span>Образовательная мобильность: студенты из России в зарубежных вузах. ЮНЕСКО, данные за 2023 год.</span></div>
+   <div class="stat"><strong>≈ 3 млн</strong><span>Трудовая миграция: легально работающие в России иностранцы. МВД, первое полугодие 2026 года.</span></div>
+   <div class="stat"><strong>Нет данных</strong><span>Возвращение: сколько людей после учёбы или работы возвращаются домой.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="chapter">
+ <div class="chapter-head reveal">
+  <div class="chapter-no">03</div>
+  <div><div class="eyebrow">География выбора</div><h2>Куда ведут маршруты?</h2><div class="chapter-lead">У каждой страны — своя история мобильности. Направления зависят от языка, стоимости обучения, визовых правил, рынка труда и уже сложившихся связей.</div></div>
+ </div>
+ <div class="content map-wrap reveal">
+  <div>
+   <svg class="map-graphic" viewBox="0 0 620 340" role="img" aria-label="Схематическая карта направлений миграции">
+    <rect width="620" height="340" fill="#e5e0d5"/>
+    <g fill="#c8c4b8" stroke="#b6b1a5" stroke-width="1">
+     <path d="M50 76 L94 44 156 53 187 90 170 130 127 147 91 125 55 130Z"/>
+     <path d="M147 158 L190 171 207 218 185 292 160 270 143 210Z"/>
+     <path d="M267 67 L315 48 356 63 371 94 344 118 305 110 278 132 253 103Z"/>
+     <path d="M303 130 L357 118 400 139 415 184 384 215 344 203 318 174Z"/>
+     <path d="M385 67 L453 42 526 62 563 103 534 137 479 130 446 151 405 119Z"/>
+     <path d="M461 205 L505 194 548 222 537 270 493 281 465 248Z"/>
+    </g>
+    <g stroke="#a7442d" stroke-width="2.5" fill="none" stroke-dasharray="6 6" opacity=".9">
+     <path d="M325 160 Q330 110 354 90"/><path d="M325 160 Q410 140 490 100"/><path d="M325 160 Q245 130 150 100"/>
+    </g>
+    <g fill="#a7442d"><circle cx="325" cy="160" r="7"/><circle cx="354" cy="90" r="6"/><circle cx="490" cy="100" r="6"/><circle cx="150" cy="100" r="6"/></g>
+    <g font-family="Arial" font-size="11" fill="#393c36"><text x="286" y="184">Регион отправления</text><text x="332" y="76">Европа</text><text x="470" y="84">Азия</text><text x="110" y="84">Америка</text></g>
+   </svg>
+   <div class="map-caption">Схематическая иллюстрация не отражает реальные объёмы или направления потоков.</div>
+  </div>
+  <div class="map-copy">
+   <div class="eyebrow">Интерактивная схема</div>
+   <h3>Маршрут зависит от цели</h3>
+   <p id="mapText">Выберите мотив переезда, чтобы увидеть, какие факторы стоит исследовать в материале.</p>
+   <div class="map-tabs">
+    <button class="active" data-map="study">Учёба</button><button data-map="work">Работа</button><button data-map="life">Качество жизни</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="chapter" id="stories">
+ <div class="chapter-head reveal">
+  <div class="chapter-no">04</div>
+  <div><div class="eyebrow">Голоса героев</div><h2>У каждого отъезда — своё объяснение</h2><div class="chapter-lead">Статистика показывает масштаб, но не объясняет, каково это — начинать жизнь заново. Для этого нужны люди и их собственные слова.</div></div>
+ </div>
+ 
+ <!-- История №1: Видео + Текст -->
+ <div class="content interview reveal">
+  <div class="video-placeholder">
+   <video controls playsinline preload="metadata" poster="student1-foto.jpg">
+    <source src="student1.mp4" type="video/mp4">
+    Ваш браузер не поддерживает видео.
+   </video>
+   <small></small>
+  </div>
+  <div class="interview-copy">
+   <div class="eyebrow">История № 1 / Студентка</div>
+   <h3>«Если бы мне дали выбор, я бы всё равно выбрала Москву и переезд»</h3>
+   <p>Ксения Савченко — Московский Политех. Студентка из Латвии</p>
+   <div class="prompt">Вопрос герою</div>
+   <p><b>Если бы вы могли вернуться в момент принятия решения, вы бы снова выбрали переезд?</b></p>
+  </div>
+ </div>
+ <div class="content two-col" style="margin-top:55px; margin-bottom: 80px;">
+  <figure class="image-block reveal">
+   <img src="third.jpg" alt="Студенты общаются в университете">
+   <figcaption>Новая среда — это не только занятия, но и поиск своего круга общения.</figcaption>
+  </figure>
+  <div class="prose reveal">
+   <p class="dropcap">Переезд не заканчивается в аэропорту. После него начинается повседневность: разобраться с документами, найти жильё, привыкнуть к учебному процессу, научиться решать бытовые вопросы и выстроить отношения с людьми вокруг.</p>
+   <p>Именно здесь ожидания встречаются с реальностью. Один человек быстро находит друзей и чувствует себя дома. Другой долго переживает одиночество. Эти истории нельзя свести к одному универсальному сценарию.</p>
+  </div>
+ </div>
+ <div class="content interview reveal">
+  <div class="video-placeholder" style="min-height: 390px;">
+   <img src="student2.jpg" alt="Студентка" style="position:absolute;width:100%;height:100%;object-fit:cover;">
+  </div>
+  <div class="interview-copy">
+   <div class="eyebrow">История № 2 / Студентка</div>
+   <h3>«Я уезжала за знаниями, чтобы однажды вернуться и внести свой вклад в будущее Кыргызстана»</h3>
+   <p>Анастасия Буряченко — Московский Политех. Студентка из Кыргызстана</p>
+   <div class="prompt">Вопрос герою</div>
+   <p><b>Хотели бы вы вернуться домой после обучения или остаться?</b></p>
+  </div>
+ </div>
+ <div class="content two-col" style="margin-top:55px; display: block;">
+  <div class="prose reveal" style="max-width: 800px; margin: 0 auto;">
+   <p class="dropcap">Поступив в университет в Москве, я мечтала получить качественное образование и построить успешную карьеру. Я уехала не потому, что мне нечего делать дома, а потому, что хотела попробовать больше. Но со временем поняла, что хочу применить полученные знания на благо своей родной страны — Кыргызстана. За годы учёбы я приобрела ценный опыт, новые навыки и идеи. После окончания университета я хочу вернуться домой, чтобы участвовать в развитии страны, создавать полезные проекты и помогать молодёжи раскрывать свой потенциал. Я уезжала за знаниями, чтобы однажды вернуться и внести свой вклад в будущее Кыргызстана.</p>
+   <p>Эти истории показывают, что за каждым решением об отъезде стоит не просто статистика, а личный опыт, страхи, надежды и поиск своего места в мире.</p>
+  </div>
+ </div>
+</section>
+
+<section class="chapter" id="brain">
+ <div class="chapter-head reveal">
+  <div class="chapter-no">05</div>
+  <div><div class="eyebrow">Обратная сторона мобильности</div><h2>Когда уезжают те, на кого рассчитывали</h2><div class="chapter-lead">Индивидуальный выбор может иметь последствия для целых отраслей и регионов. Так возникает дискуссия об «утечке мозгов».</div></div>
+ </div>
+ <div class="content two-col">
+  <div class="prose reveal">
+   <p class="dropcap">Когда из страны уезжают молодые специалисты, она может терять не только работников. Вместе с ними уезжают знания, профессиональные связи, предпринимательские идеи и часть человеческого капитала, на развитие которого ушли годы.</p>
+   <p>Но у этой истории есть и другая сторона. Мигранты могут возвращаться с новым опытом, инвестировать в проекты на родине, передавать знания и создавать международные профессиональные сети.</p>
+   <p>Поэтому вопрос не только в том, как остановить отъезд. Важно понять, как сделать так, чтобы связь человека с родной страной сохранялась независимо от места его работы и жизни.</p>
+  </div>
+  <div class="reveal">
+   <div style="background:#e5e0d5;padding:30px">
+    <div class="eyebrow">Две стороны процесса</div>
+    <h3 style="font:30px var(--serif);font-weight:normal;margin:12px 0">Потери и возможности</h3>
+    <p style="font-size:13px"><b style="color:var(--accent)">Риски для страны происхождения</b><br>Дефицит специалистов, потеря инвестиций в образование, кадровые разрывы.</p>
+    <hr style="border:0;border-top:1px solid #c5c0b5;margin:22px 0">
+    <p style="font-size:13px"><b style="color:var(--accent)">Потенциальные выгоды</b><br>Денежные переводы, трансфер знаний, международные связи, возвращение с новым опытом.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="chapter">
+ <div class="chapter-head reveal">
+  <div class="chapter-no">06</div>
+  <div><div class="eyebrow">Время решения</div><h2>Остаться — тоже выбор</h2><div class="chapter-lead">Решение о возвращении редко бывает одномоментным. Оно складывается из работы, семьи, безопасности, профессиональных перспектив и ощущения дома.</div></div>
+ </div>
+ <div class="content timeline reveal">
+  <div class="time-item"><b>До отъезда</b><h3>Ожидания</h3><p>Человек представляет, какой будет жизнь в другой стране, и сравнивает доступные ему возможности.</p></div>
+  <div class="time-item"><b>Первые месяцы</b><h3>Адаптация</h3><p>Новые правила, документы, язык, жильё и круг общения. Первоначальный образ страны сталкивается с повседневностью.</p></div>
+  <div class="time-item"><b>После учёбы</b><h3>Развилка</h3><p>Появляется выбор: искать работу на месте, переезжать дальше или возвращаться домой.</p></div>
+  <div class="time-item"><b>Через несколько лет</b><h3>Связь с домом</h3><p>Даже если человек остаётся за границей, его отношения с родной страной могут продолжаться через семью, работу, проекты и профессиональные контакты.</p></div>
+ </div>
+</section>
+
+<section class="choice reveal">
+ <div class="eyebrow">Вопрос читателю</div>
+ <h2>А если бы у вас был выбор — что бы вы сделали?</h2>
+ <p>Представьте: вы можете получить образование или работу за границей. Но решение означает начать многое с нуля и на время оставить привычную жизнь.</p>
+ <div class="choice-options">
+  <button data-choice="stay">Остаться дома</button><button data-choice="leave">Уехать за возможностями</button><button data-choice="unsure">Пока не знаю</button>
+ </div>
+ <div class="choice-result" id="choiceResult" aria-live="polite">Выберите вариант — и подумайте, что стоит за вашим решением.</div>
+</section>
+
+<section class="intro reveal">
+ <div class="eyebrow">Вместо заключения</div>
+ <p>Возможно, главный вопрос не в том, почему молодые люди уезжают. А в том, <i>какое будущее они хотят найти — и где у них есть возможность его построить.</i></p>
+ <div class="small">Уехать и остаться — не всегда противоположности. Иногда возможность вернуться начинается с того, что человек однажды получил шанс уехать.</div>
+</section>
+
+<section class="sources" id="sources">
+ <div class="sources-inner">
+  <div class="eyebrow" style="color:#e2a38e">Редакционная справка</div>
+  <h2>Источники и материалы</h2>
+  <ol>
+   <li><a href="https://www.iom.int/" target="_blank" rel="noopener">Международная организация по миграции (IOM)</a> — доклады и данные о международной миграции.</li>
+   <li><a href="https://www.unesco.org/en/higher-education" target="_blank" rel="noopener">ЮНЕСКО — высшее образование</a> — материалы об образовательной мобильности.</li>
+   <li><a href="https://data.worldbank.org/" target="_blank" rel="noopener">World Bank Open Data</a> — международные показатели развития и миграции.</li>
+   <li><a href="https://rosstat.gov.ru/folder/12781?" target="_blank" rel="noopener">Росстат — «Молодёжь России»</a> — национальная статистика.</li>
+   <li><a href="https://www.audit-it.ru/news/finance/1143173.html" target="_blank" rel="noopener">Данные МВД о трудовых мигрантах, I полугодие 2026</a> — по расчётам «Известий».</li>
+   <li><a href="https://opportunities-insight.britishcouncil.org/download/data/50484/22888" target="_blank" rel="noopener">British Council</a> — данные ЮНЕСКО о российских студентах за рубежом, 2023.</li>
+   <li><a href="https://rosstat.gov.ru/" target="_blank" rel="noopener">Росстат</a> — официальная статистика Российской Федерации.</li>
+  </ol>
+ </div>
+</section>
+</main>
+<footer><span>Уехать нельзя остаться · Спецпроект</span><span>Редакционный прототип · 2026</span></footer>
+
+<script>
+const progress=document.getElementById('progress');
+function updateProgress(){
+ const max=document.documentElement.scrollHeight-window.innerHeight;
+ progress.style.width=(max>0?window.scrollY/max*100:0)+'%';
+}
+window.addEventListener('scroll',updateProgress,{passive:true});
+updateProgress();
+
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('nav');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+const mapTexts={
+ study:'Для учёбы важны стоимость программы, язык преподавания, стипендии, признание диплома, условия проживания и возможность стажировки.',
+ work:'Для работы важны спрос на профессию, уровень оплаты, признание квалификации, визовые правила и перспективы карьерного роста.',
+ life:'На решение влияют безопасность, доступ к медицине, качество городской среды, близость культурной среды и возможность жить рядом с близкими.'
+};
+
+document.querySelectorAll('[data-map]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-map]').forEach(b=>b.classList.remove('active'));
+ btn.classList.add('active');
+ document.getElementById('mapText').textContent=mapTexts[btn.dataset.map];
+}));
+
+const responses={
+ stay:'Остаться — значит строить возможности там, где находятся ваши корни. Но для этого важны условия и перспективы.',
+ leave:'Уехать — значит расширить горизонты. Но новый шанс почти всегда связан с новой ответственностью и адаптацией.',
+ unsure:'Неопределённость — тоже честный ответ. Иногда решение становится понятным только после знакомства с реальными возможностями.'
+};
+
+document.querySelectorAll('[data-choice]').forEach(btn=>btn.addEventListener('click',()=>{
+ document.querySelectorAll('[data-choice]').forEach(b=>b.classList.remove('active'));
+ btn.classList.add('active');
+ document.getElementById('choiceResult').textContent=responses[btn.dataset.choice];
+}));
+</script>
+</body>
+</html>
